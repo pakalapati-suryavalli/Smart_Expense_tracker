@@ -22,7 +22,7 @@ with st.sidebar:
             add_expense(str(exp_date), category, description, amount)
             st.success("✅ Expense Added!")
         else:
-            st.error("Amount 0 కంటే ఎక్కువ ఉండాలి!")
+            st.error("Amount 0")
 
 # Main Area
 col1, col2 = st.columns(2)
